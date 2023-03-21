@@ -1,7 +1,8 @@
 A body mass index (BMI) calculator made in Python can be a useful tool to help individuals track their weight and assess their overall health. 
 
 Here are a few ways you can utilize it:
-	1.	Determine your BMI: To use the BMI calculator, enter your height and weight, and the calculator will determine your BMI. This can help you determine if you are underweight, normal weight, overweight, or obese. Knowing your BMI can be an important first step in assessing your overall health and developing a plan to improve it. 
+	
+    1.	Determine your BMI: To use the BMI calculator, enter your height and weight, and the calculator will determine your BMI. This can help you determine if you are underweight, normal weight, overweight, or obese. Knowing your BMI can be an important first step in assessing your overall health and developing a plan to improve it. 
 
 	2.	Track your weight over time: By using the BMI calculator regularly, you can track your weight and BMI over time. This can help you monitor changes in your weight and identify trends that may indicate a need for adjustments to your diet or exercise routine. 
 
